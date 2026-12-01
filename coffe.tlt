@@ -1,0 +1,1511 @@
+##LANGUAGES
+LD
+##END_LANGUAGES
+
+##FLAGS
+##NAMES
+##IDENTIFIERS
+##COMMENTS
+##ALL
+##END_FLAGS
+
+##NAME_ITEM
+[E:\Others\Directories\plk\coffe.pro::Vis_Cofeewarka::0]
+Vis_Cofeewarka
+##LD :: ##TODO
+##END_NAME_ITEM
+
+##NAME_ITEM
+[E:\Others\Directories\plk\coffe.pro::Vis_Dynamic::0]
+Vis_Dynamic
+##LD :: ##TODO
+##END_NAME_ITEM
+
+##NAME_ITEM
+[E:\Others\Directories\plk\coffe.pro::Vis_Schema::0]
+Vis_Schema
+##LD :: ##TODO
+##END_NAME_ITEM
+
+##NAME_ITEM
+[E:\Others\Directories\plk\coffe.pro::Standard::1]
+Standard
+##LD :: ##TODO
+##END_NAME_ITEM
+
+##NAME_ITEM
+POU
+##LD :: ##TODO
+##END_NAME_ITEM
+
+##NAME_ITEM
+FB_Display
+##LD :: ##TODO
+##END_NAME_ITEM
+
+##NAME_ITEM
+FB_Heater
+##LD :: ##TODO
+##END_NAME_ITEM
+
+##NAME_ITEM
+FB_HeaterColor
+##LD :: ##TODO
+##END_NAME_ITEM
+
+##NAME_ITEM
+FB_HeaterDiag
+##LD :: ##TODO
+##END_NAME_ITEM
+
+##NAME_ITEM
+FB_Levels
+##LD :: ##TODO
+##END_NAME_ITEM
+
+##NAME_ITEM
+FB_Modes
+##LD :: ##TODO
+##END_NAME_ITEM
+
+##NAME_ITEM
+FB_Portion
+##LD :: ##TODO
+##END_NAME_ITEM
+
+##NAME_ITEM
+FB_RelayLevel
+##LD :: ##TODO
+##END_NAME_ITEM
+
+##NAME_ITEM
+FB_RelayTemp
+##LD :: ##TODO
+##END_NAME_ITEM
+
+##NAME_ITEM
+FB_RunLatch
+##LD :: ##TODO
+##END_NAME_ITEM
+
+##NAME_ITEM
+FB_SimHeater
+##LD :: ##TODO
+##END_NAME_ITEM
+
+##NAME_ITEM
+FB_SimWater
+##LD :: ##TODO
+##END_NAME_ITEM
+
+##NAME_ITEM
+FB_StateMachine
+##LD :: ##TODO
+##END_NAME_ITEM
+
+##NAME_ITEM
+PLC_PRG
+##LD :: ##TODO
+##END_NAME_ITEM
+
+##NAME_ITEM
+Global_Variables
+##LD :: ##TODO
+##END_NAME_ITEM
+
+##NAME_ITEM
+Variable_Configuration
+##LD :: ##TODO
+##END_NAME_ITEM
+
+##COMMENT_ITEM
+[E:\Others\Directories\plk\coffe.pro::FB_Display (FB-ST)::3]
+(*Читает iPortii*)
+##LD :: ##TODO
+##END_COMMENT_ITEM
+
+##COMMENT_ITEM
+[E:\Others\Directories\plk\coffe.pro::FB_Display (FB-ST)::4]
+(*Пишет d0, d1, d2*)
+##LD :: ##TODO
+##END_COMMENT_ITEM
+
+##COMMENT_ITEM
+[E:\Others\Directories\plk\coffe.pro::FB_Display (FB-ST)::1]
+(* остаток от деления на 2 = младший бит *)
+##LD :: ##TODO
+##END_COMMENT_ITEM
+
+##COMMENT_ITEM
+[E:\Others\Directories\plk\coffe.pro::FB_Display (FB-ST)::2]
+(* сдвинули на бит вправо — взяли следующий *)
+##LD :: ##TODO
+##END_COMMENT_ITEM
+
+##COMMENT_ITEM
+[E:\Others\Directories\plk\coffe.pro::FB_HeaterColor (FB-ST)::3]
+(* интенсивность каналов G и B, 0..255 *)
+##LD :: ##TODO
+##END_COMMENT_ITEM
+
+##COMMENT_ITEM
+[E:\Others\Directories\plk\coffe.pro::FB_HeaterColor (FB-ST)::4]
+(* собранный цвет числом, до перехода в битовый тип *)
+##LD :: ##TODO
+##END_COMMENT_ITEM
+
+##COMMENT_ITEM
+[E:\Others\Directories\plk\coffe.pro::FB_HeaterColor (FB-ST)::2]
+(* холодный: белый *)
+##LD :: ##TODO
+##END_COMMENT_ITEM
+
+##COMMENT_ITEM
+[E:\Others\Directories\plk\coffe.pro::FB_HeaterColor (FB-ST)::4]
+(* раскалённый: ярко-красный *)
+##LD :: ##TODO
+##END_COMMENT_ITEM
+
+##COMMENT_ITEM
+[E:\Others\Directories\plk\coffe.pro::FB_HeaterDiag (FB-ST)::3]
+(* память прошлого скана для детектора спада *)
+##LD :: ##TODO
+##END_COMMENT_ITEM
+
+##COMMENT_ITEM
+[E:\Others\Directories\plk\coffe.pro::FB_HeaterDiag (FB-ST)::2]
+(* Виток 6. Диагностика нагревателя (п.5 ТЗ).
+   Читает: actHtr, sRT, pbAvost. Пишет: errHtr. Дёргает: tmrHtr. *)
+##LD :: ##TODO
+##END_COMMENT_ITEM
+
+##COMMENT_ITEM
+[E:\Others\Directories\plk\coffe.pro::FB_HeaterDiag (FB-ST)::4]
+(* путь 1: не вышел на рабочую температуру за T0 *)
+##LD :: ##TODO
+##END_COMMENT_ITEM
+
+##COMMENT_ITEM
+[E:\Others\Directories\plk\coffe.pro::FB_HeaterDiag (FB-ST)::7]
+(* защёлка ошибки: два детектора, сброс ТОЛЬКО по кнопке Авост *)
+##LD :: ##TODO
+##END_COMMENT_ITEM
+
+##COMMENT_ITEM
+[E:\Others\Directories\plk\coffe.pro::FB_HeaterDiag (FB-ST)::9]
+(* таймаут T0 *)
+##LD :: ##TODO
+##END_COMMENT_ITEM
+
+##COMMENT_ITEM
+[E:\Others\Directories\plk\coffe.pro::FB_HeaterDiag (FB-ST)::10]
+(* спад РТ при включённом нагревателе *)
+##LD :: ##TODO
+##END_COMMENT_ITEM
+
+##COMMENT_ITEM
+[E:\Others\Directories\plk\coffe.pro::FB_HeaterDiag (FB-ST)::13]
+(* обновление памяти — строго последней строкой *)
+##LD :: ##TODO
+##END_COMMENT_ITEM
+
+##COMMENT_ITEM
+[E:\Others\Directories\plk\coffe.pro::FB_Levels (FB-ST)::1]
+(* подача при наличии воды *)
+##LD :: ##TODO
+##END_COMMENT_ITEM
+
+##COMMENT_ITEM
+[E:\Others\Directories\plk\coffe.pro::FB_Levels (FB-ST)::2]
+(* нагрев при рабочей температуре *)
+##LD :: ##TODO
+##END_COMMENT_ITEM
+
+##COMMENT_ITEM
+[E:\Others\Directories\plk\coffe.pro::FB_Levels (FB-ST)::3]
+(* выпуск пара *)
+##LD :: ##TODO
+##END_COMMENT_ITEM
+
+##COMMENT_ITEM
+[E:\Others\Directories\plk\coffe.pro::FB_Levels (FB-ST)::5]
+(* п.6: непуста, если открывался Кл1 с водой; сброс после выпуска T2 *)
+##LD :: ##TODO
+##END_COMMENT_ITEM
+
+##COMMENT_ITEM
+[E:\Others\Directories\plk\coffe.pro::FB_Levels (FB-ST)::7]
+(* п.7: полна после подачи T1; сброс с началом выпуска *)
+##LD :: ##TODO
+##END_COMMENT_ITEM
+
+##COMMENT_ITEM
+[E:\Others\Directories\plk\coffe.pro::FB_Levels (FB-ST)::9]
+(* п.8: пар после нагрева T3 при РТ; сброс когда ёмкость опустела *)
+##LD :: ##TODO
+##END_COMMENT_ITEM
+
+##COMMENT_ITEM
+[E:\Others\Directories\plk\coffe.pro::FB_Portion (FB-ST)::3]
+(*Читает pbPlus, pbMinus, pbAvost, cInWork, cPortionDone*)
+##LD :: ##TODO
+##END_COMMENT_ITEM
+
+##COMMENT_ITEM
+[E:\Others\Directories\plk\coffe.pro::FB_Portion (FB-ST)::4]
+(*Пишет iPortii*)
+##LD :: ##TODO
+##END_COMMENT_ITEM
+
+##COMMENT_ITEM
+[E:\Others\Directories\plk\coffe.pro::FB_RelayLevel (FB-ST)::3]
+(*Читает sDU*)
+##LD :: ##TODO
+##END_COMMENT_ITEM
+
+##COMMENT_ITEM
+[E:\Others\Directories\plk\coffe.pro::FB_RelayLevel (FB-ST)::4]
+(*Пишет lpDU*)
+##LD :: ##TODO
+##END_COMMENT_ITEM
+
+##COMMENT_ITEM
+[E:\Others\Directories\plk\coffe.pro::FB_RelayTemp (FB-ST)::3]
+(*Читает sUT, sLT, sRT*)
+##LD :: ##TODO
+##END_COMMENT_ITEM
+
+##COMMENT_ITEM
+[E:\Others\Directories\plk\coffe.pro::FB_RelayTemp (FB-ST)::4]
+(*Пишет lpVT, lpNT, lpRT*)
+##LD :: ##TODO
+##END_COMMENT_ITEM
+
+##COMMENT_ITEM
+[E:\Others\Directories\plk\coffe.pro::FB_StateMachine (FB-ST)::1]
+(* идёт приготовление текущей порции: подача началась или ёмкость непуста (п.2) *)
+##LD :: ##TODO
+##END_COMMENT_ITEM
+
+##COMMENT_ITEM
+[E:\Others\Directories\plk\coffe.pro::FB_StateMachine (FB-ST)::3]
+(* порция готова: выпуск пара завершил опустошение (импульс для FB_Portion) *)
+##LD :: ##TODO
+##END_COMMENT_ITEM
+
+##COMMENT_ITEM
+[E:\Others\Directories\plk\coffe.pro::PLC_PRG (PRG-ST)::1]
+(* ==== КОНТРАКТ СКАНА: порядок вызовов фиксирован, менять только вдвоём ==== *)
+##LD :: ##TODO
+##END_COMMENT_ITEM
+
+##COMMENT_ITEM
+[E:\Others\Directories\plk\coffe.pro::PLC_PRG (PRG-ST)::5]
+(* 1. ретрансляция датчиков температуры на лампы *)
+##LD :: ##TODO
+##END_COMMENT_ITEM
+
+##COMMENT_ITEM
+[E:\Others\Directories\plk\coffe.pro::PLC_PRG (PRG-ST)::6]
+(* 2. ретрансляция уровня на лампу *)
+##LD :: ##TODO
+##END_COMMENT_ITEM
+
+##COMMENT_ITEM
+[E:\Others\Directories\plk\coffe.pro::PLC_PRG (PRG-ST)::9]
+(* 3. таймеры подачи/нагрева/пара вызываются ЗДЕСЬ внутри;
+                        lpU0/lpU1/lpPar свежие. Их IN берут режимы ПРОШЛОГО скана —
+                        это и есть семантика TON «выход по входу прошлого цикла» *)
+##LD :: ##TODO
+##END_COMMENT_ITEM
+
+##COMMENT_ITEM
+[E:\Others\Directories\plk\coffe.pro::PLC_PRG (PRG-ST)::10]
+(* 4. tmrHtr внутри; errHtr свежая (по actHtr прошлого скана — норма) *)
+##LD :: ##TODO
+##END_COMMENT_ITEM
+
+##COMMENT_ITEM
+[E:\Others\Directories\plk\coffe.pro::PLC_PRG (PRG-ST)::11]
+(* 5. cFin/mSysOn/mZaver/mAvost/cIdleRun свежие ДО логики и исполнителей *)
+##LD :: ##TODO
+##END_COMMENT_ITEM
+
+##COMMENT_ITEM
+[E:\Others\Directories\plk\coffe.pro::PLC_PRG (PRG-ST)::12]
+(* 6. actHtr по свежим mSysOn/errHtr *)
+##LD :: ##TODO
+##END_COMMENT_ITEM
+
+##COMMENT_ITEM
+[E:\Others\Directories\plk\coffe.pro::PLC_PRG (PRG-ST)::13]
+(* 8. cInWork и импульс cPortionDone по свежим режимам/уровням *)
+##LD :: ##TODO
+##END_COMMENT_ITEM
+
+##COMMENT_ITEM
+[E:\Others\Directories\plk\coffe.pro::PLC_PRG (PRG-ST)::14]
+(* 9. iPortii по свежему cPortionDone *)
+##LD :: ##TODO
+##END_COMMENT_ITEM
+
+##COMMENT_ITEM
+[E:\Others\Directories\plk\coffe.pro::PLC_PRG (PRG-ST)::15]
+(* 7. режимы mFeed/mHeat/mSteam и клапаны vlv1/vlv2 по свежим mSysOn/уровням *)
+##LD :: ##TODO
+##END_COMMENT_ITEM
+
+##COMMENT_ITEM
+[E:\Others\Directories\plk\coffe.pro::PLC_PRG (PRG-ST)::16]
+(* 10. биты d0..d2 по свежему iPortii — в самом конце *)
+##LD :: ##TODO
+##END_COMMENT_ITEM
+
+##COMMENT_ITEM
+[E:\Others\Directories\plk\coffe.pro::Global_Variables::3]
+(* ---- ?????: ?????? (prefix pb) ---- *)
+##LD :: ##TODO
+##END_COMMENT_ITEM
+
+##COMMENT_ITEM
+[E:\Others\Directories\plk\coffe.pro::Global_Variables::4]
+(* ?????? "????"            *)
+##LD :: ##TODO
+##END_COMMENT_ITEM
+
+##COMMENT_ITEM
+[E:\Others\Directories\plk\coffe.pro::Global_Variables::5]
+(* ?????? "?????" (????.????)*)
+##LD :: ##TODO
+##END_COMMENT_ITEM
+
+##COMMENT_ITEM
+[E:\Others\Directories\plk\coffe.pro::Global_Variables::6]
+(* ?????? "??????" (???????) *)
+##LD :: ##TODO
+##END_COMMENT_ITEM
+
+##COMMENT_ITEM
+[E:\Others\Directories\plk\coffe.pro::Global_Variables::7]
+(* ?????? "+" (?????? +1)    *)
+##LD :: ##TODO
+##END_COMMENT_ITEM
+
+##COMMENT_ITEM
+[E:\Others\Directories\plk\coffe.pro::Global_Variables::8]
+(* ?????? "-" (?????? -1)    *)
+##LD :: ##TODO
+##END_COMMENT_ITEM
+
+##COMMENT_ITEM
+[E:\Others\Directories\plk\coffe.pro::Global_Variables::10]
+(* ---- ?????: ??????? (prefix s) ---- *)
+##LD :: ##TODO
+##END_COMMENT_ITEM
+
+##COMMENT_ITEM
+[E:\Others\Directories\plk\coffe.pro::Global_Variables::11]
+[E:\Others\Directories\plk\coffe.pro::Global_Variables::13]
+(* ?????? ??????? ??????????? ??????????? (???) *)
+##LD :: ##TODO
+##END_COMMENT_ITEM
+
+##COMMENT_ITEM
+[E:\Others\Directories\plk\coffe.pro::Global_Variables::12]
+(* ?????? ?????? ??????????? ???????????  (???) *)
+##LD :: ##TODO
+##END_COMMENT_ITEM
+
+##COMMENT_ITEM
+[E:\Others\Directories\plk\coffe.pro::Global_Variables::14]
+(* ?????? ?????? ???? ? ??????????        (??)  *)
+##LD :: ##TODO
+##END_COMMENT_ITEM
+
+##COMMENT_ITEM
+[E:\Others\Directories\plk\coffe.pro::Global_Variables::16]
+(* ---- ??????: ??????? (prefix vlv) ---- *)
+##LD :: ##TODO
+##END_COMMENT_ITEM
+
+##COMMENT_ITEM
+[E:\Others\Directories\plk\coffe.pro::Global_Variables::17]
+(* ??????? ?????? 1 (?????? ????)  *)
+##LD :: ##TODO
+##END_COMMENT_ITEM
+
+##COMMENT_ITEM
+[E:\Others\Directories\plk\coffe.pro::Global_Variables::18]
+(* ??????? ?????? 2 (?????? ????)  *)
+##LD :: ##TODO
+##END_COMMENT_ITEM
+
+##COMMENT_ITEM
+[E:\Others\Directories\plk\coffe.pro::Global_Variables::20]
+(* ---- ??????: ??????? (prefix act) ---- *)
+##LD :: ##TODO
+##END_COMMENT_ITEM
+
+##COMMENT_ITEM
+[E:\Others\Directories\plk\coffe.pro::Global_Variables::21]
+(* ???????? ??????????? (= ????? "??????????? ???????", ?.16) *)
+##LD :: ##TODO
+##END_COMMENT_ITEM
+
+##COMMENT_ITEM
+[E:\Others\Directories\plk\coffe.pro::Global_Variables::23]
+(* ---- ??????: ??????/????? ??????? (prefix m) ---- *)
+##LD :: ##TODO
+##END_COMMENT_ITEM
+
+##COMMENT_ITEM
+[E:\Others\Directories\plk\coffe.pro::Global_Variables::24]
+(* ?????/????? "?????? ????"   (?.13) *)
+##LD :: ##TODO
+##END_COMMENT_ITEM
+
+##COMMENT_ITEM
+[E:\Others\Directories\plk\coffe.pro::Global_Variables::25]
+(* ?????/????? "??????????"    (?.14) *)
+##LD :: ##TODO
+##END_COMMENT_ITEM
+
+##COMMENT_ITEM
+[E:\Others\Directories\plk\coffe.pro::Global_Variables::26]
+(* ?????/????? "?????? ????"   (?.15) *)
+##LD :: ##TODO
+##END_COMMENT_ITEM
+
+##COMMENT_ITEM
+[E:\Others\Directories\plk\coffe.pro::Global_Variables::28]
+(* ---- ??????: ?????????/????? ????????? (prefix m) ---- *)
+##LD :: ##TODO
+##END_COMMENT_ITEM
+
+##COMMENT_ITEM
+[E:\Others\Directories\plk\coffe.pro::Global_Variables::29]
+(* ??????? ???????? (= ????? "????????? ????????", ?.10) *)
+##LD :: ##TODO
+##END_COMMENT_ITEM
+
+##COMMENT_ITEM
+[E:\Others\Directories\plk\coffe.pro::Global_Variables::30]
+(* ????? ???????? ?????????? (= ????? "?????????", ?.11) *)
+##LD :: ##TODO
+##END_COMMENT_ITEM
+
+##COMMENT_ITEM
+[E:\Others\Directories\plk\coffe.pro::Global_Variables::31]
+(* ????????? ????????? (= ??????? ?????, ?.12)            *)
+##LD :: ##TODO
+##END_COMMENT_ITEM
+
+##COMMENT_ITEM
+[E:\Others\Directories\plk\coffe.pro::Global_Variables::33]
+(* ---- ??????: ?????-???????????? ???????? (prefix lp, ?.4) ---- *)
+##LD :: ##TODO
+##END_COMMENT_ITEM
+
+##COMMENT_ITEM
+[E:\Others\Directories\plk\coffe.pro::Global_Variables::34]
+(* ????? "???????"  = sUT *)
+##LD :: ##TODO
+##END_COMMENT_ITEM
+
+##COMMENT_ITEM
+[E:\Others\Directories\plk\coffe.pro::Global_Variables::35]
+(* ????? "??????"   = sLT *)
+##LD :: ##TODO
+##END_COMMENT_ITEM
+
+##COMMENT_ITEM
+[E:\Others\Directories\plk\coffe.pro::Global_Variables::36]
+(* ????? "???????"  = sRT *)
+##LD :: ##TODO
+##END_COMMENT_ITEM
+
+##COMMENT_ITEM
+[E:\Others\Directories\plk\coffe.pro::Global_Variables::37]
+(* ????? "??????? ????" = sDU (??????????, ?.5 ????????????) *)
+##LD :: ##TODO
+##END_COMMENT_ITEM
+
+##COMMENT_ITEM
+[E:\Others\Directories\plk\coffe.pro::Global_Variables::39]
+(* ---- ??????: ????? ???????/???? ??????? (prefix lp, ?.6-8) ---- *)
+##LD :: ##TODO
+##END_COMMENT_ITEM
+
+##COMMENT_ITEM
+[E:\Others\Directories\plk\coffe.pro::Global_Variables::40]
+(* "??????? 0"  - ??????? ???????   *)
+##LD :: ##TODO
+##END_COMMENT_ITEM
+
+##COMMENT_ITEM
+[E:\Others\Directories\plk\coffe.pro::Global_Variables::41]
+(* "??????? 1"  - ??????? ?????     *)
+##LD :: ##TODO
+##END_COMMENT_ITEM
+
+##COMMENT_ITEM
+[E:\Others\Directories\plk\coffe.pro::Global_Variables::42]
+(* "???/????????" - ? ??????? ???? ??? *)
+##LD :: ##TODO
+##END_COMMENT_ITEM
+
+##COMMENT_ITEM
+[E:\Others\Directories\plk\coffe.pro::Global_Variables::44]
+(* ---- ??????: ??????/????? ?????? (prefix err) ---- *)
+##LD :: ##TODO
+##END_COMMENT_ITEM
+
+##COMMENT_ITEM
+[E:\Others\Directories\plk\coffe.pro::Global_Variables::45]
+(* ??????? ?????/?????? "??????????? ??????????" (?.5) *)
+##LD :: ##TODO
+##END_COMMENT_ITEM
+
+##COMMENT_ITEM
+[E:\Others\Directories\plk\coffe.pro::Global_Variables::47]
+(* ---- ??????: ???????, 3 ???? (prefix d, ?.1) ---- *)
+##LD :: ##TODO
+##END_COMMENT_ITEM
+
+##COMMENT_ITEM
+[E:\Others\Directories\plk\coffe.pro::Global_Variables::48]
+(* ???????, ??? 0 (???????) *)
+##LD :: ##TODO
+##END_COMMENT_ITEM
+
+##COMMENT_ITEM
+[E:\Others\Directories\plk\coffe.pro::Global_Variables::49]
+(* ???????, ??? 1           *)
+##LD :: ##TODO
+##END_COMMENT_ITEM
+
+##COMMENT_ITEM
+[E:\Others\Directories\plk\coffe.pro::Global_Variables::50]
+(* ???????, ??? 2 (???????) *)
+##LD :: ##TODO
+##END_COMMENT_ITEM
+
+##COMMENT_ITEM
+[E:\Others\Directories\plk\coffe.pro::Global_Variables::52]
+(* ---- ??????????????? ?????????? (prefix c) + ??????? ---- *)
+##LD :: ##TODO
+##END_COMMENT_ITEM
+
+##COMMENT_ITEM
+[E:\Others\Directories\plk\coffe.pro::Global_Variables::53]
+(* ??????? ?????? 0..7 (?.2)                      *)
+##LD :: ##TODO
+##END_COMMENT_ITEM
+
+##COMMENT_ITEM
+[E:\Others\Directories\plk\coffe.pro::Global_Variables::54]
+(* ??????? ?????????? ?????? ????????? (?.9)      *)
+##LD :: ##TODO
+##END_COMMENT_ITEM
+
+##COMMENT_ITEM
+[E:\Others\Directories\plk\coffe.pro::Global_Variables::55]
+(* ???? ????????????? ??????? ?????? (?????? "-", ?.2) *)
+##LD :: ##TODO
+##END_COMMENT_ITEM
+
+##COMMENT_ITEM
+[E:\Others\Directories\plk\coffe.pro::Global_Variables::56]
+(* ???????? ?????? ????? ????????? ?????????      *)
+##LD :: ##TODO
+##END_COMMENT_ITEM
+
+##COMMENT_ITEM
+[E:\Others\Directories\plk\coffe.pro::Global_Variables::57]
+(* ???????? ??????? ??????????? (????? ?????, ?????? ???????????) *)
+##LD :: ##TODO
+##END_COMMENT_ITEM
+
+##COMMENT_ITEM
+[E:\Others\Directories\plk\coffe.pro::Global_Variables::60]
+(* ---- Симуляция физики нагревателя ---- *)
+##LD :: ##TODO
+##END_COMMENT_ITEM
+
+##COMMENT_ITEM
+[E:\Others\Directories\plk\coffe.pro::Global_Variables::61]
+(* Текущая температура нагревателя *)
+##LD :: ##TODO
+##END_COMMENT_ITEM
+
+##COMMENT_ITEM
+[E:\Others\Directories\plk\coffe.pro::Global_Variables::62]
+(* Переключатель: TRUE=авто-нагрев, FALSE=ручные датчики *)
+##LD :: ##TODO
+##END_COMMENT_ITEM
+
+##COMMENT_ITEM
+[E:\Others\Directories\plk\coffe.pro::Global_Variables::63]
+(* Цвет для эллипса нагревателя (пишет FB_HeaterColor) *)
+##LD :: ##TODO
+##END_COMMENT_ITEM
+
+##COMMENT_ITEM
+[E:\Others\Directories\plk\coffe.pro::Global_Variables::65]
+(* ---- ??????? (prefix tmr), ??????? PT ???????? ? ????????????? ---- *)
+##LD :: ##TODO
+##END_COMMENT_ITEM
+
+##COMMENT_ITEM
+[E:\Others\Directories\plk\coffe.pro::Global_Variables::66]
+(* ????? ?????? ????  (T1)  *)
+##LD :: ##TODO
+##END_COMMENT_ITEM
+
+##COMMENT_ITEM
+[E:\Others\Directories\plk\coffe.pro::Global_Variables::67]
+(* ????? ??????? ???? (T2)  *)
+##LD :: ##TODO
+##END_COMMENT_ITEM
+
+##COMMENT_ITEM
+[E:\Others\Directories\plk\coffe.pro::Global_Variables::68]
+(* ????? ?????????? ???? ?? ???? (T3) *)
+##LD :: ##TODO
+##END_COMMENT_ITEM
+
+##COMMENT_ITEM
+[E:\Others\Directories\plk\coffe.pro::Global_Variables::69]
+(* ????? ??????????? ?????? ??????????? (T0) *)
+##LD :: ##TODO
+##END_COMMENT_ITEM
+
+##COMMENT_ITEM
+[E:\Others\Directories\plk\coffe.pro::Global_Variables::73]
+(* ---- Симуляция физики воды/пара/напитка ---- *)
+##LD :: ##TODO
+##END_COMMENT_ITEM
+
+##COMMENT_ITEM
+[E:\Others\Directories\plk\coffe.pro::Global_Variables::74]
+(* объём резервуара, 0..100 *)
+##LD :: ##TODO
+##END_COMMENT_ITEM
+
+##COMMENT_ITEM
+[E:\Others\Directories\plk\coffe.pro::Global_Variables::75]
+(* объём в ёмкости для кипячения *)
+##LD :: ##TODO
+##END_COMMENT_ITEM
+
+##COMMENT_ITEM
+[E:\Others\Directories\plk\coffe.pro::Global_Variables::76]
+(* объём напитка в колбе *)
+##LD :: ##TODO
+##END_COMMENT_ITEM
+
+##COMMENT_ITEM
+[E:\Others\Directories\plk\coffe.pro::Global_Variables::77]
+(* TRUE: sDU от уровня; FALSE: ручной override *)
+##LD :: ##TODO
+##END_COMMENT_ITEM
+
+##COMMENT_ITEM
+[E:\Others\Directories\plk\coffe.pro::Global_Variables::78]
+(* имитация долива резервуара *)
+##LD :: ##TODO
+##END_COMMENT_ITEM
+
+##COMMENT_ITEM
+[E:\Others\Directories\plk\coffe.pro::Global_Variables::79]
+(* имитация слива резервуара *)
+##LD :: ##TODO
+##END_COMMENT_ITEM
+
+##IDENTIFIER_ITEM
+[E:\Others\Directories\plk\coffe.pro::FB_Display (FB-ST)::1]
+[E:\Others\Directories\plk\coffe.pro::PLC_PRG (PRG-ST)::15]
+FB_Display
+##LD :: ##TODO
+##END_IDENTIFIER_ITEM
+
+##IDENTIFIER_ITEM
+[E:\Others\Directories\plk\coffe.pro::FB_Display (FB-ST)::1]
+[E:\Others\Directories\plk\coffe.pro::Global_Variables::48]
+d0
+##LD :: ##TODO
+##END_IDENTIFIER_ITEM
+
+##IDENTIFIER_ITEM
+[E:\Others\Directories\plk\coffe.pro::FB_Display (FB-ST)::1]
+[E:\Others\Directories\plk\coffe.pro::FB_Display (FB-ST)::2]
+[E:\Others\Directories\plk\coffe.pro::FB_Display (FB-ST)::3]
+[E:\Others\Directories\plk\coffe.pro::FB_Portion (FB-ST)::6]
+[E:\Others\Directories\plk\coffe.pro::FB_Portion (FB-ST)::7]
+[E:\Others\Directories\plk\coffe.pro::FB_Portion (FB-ST)::8]
+[E:\Others\Directories\plk\coffe.pro::FB_Portion (FB-ST)::9]
+[E:\Others\Directories\plk\coffe.pro::FB_Portion (FB-ST)::10]
+[E:\Others\Directories\plk\coffe.pro::FB_Portion (FB-ST)::12]
+[E:\Others\Directories\plk\coffe.pro::FB_RunLatch (FB-ST)::10]
+[E:\Others\Directories\plk\coffe.pro::Global_Variables::53]
+iPortii
+##LD :: ##TODO
+##END_IDENTIFIER_ITEM
+
+##IDENTIFIER_ITEM
+[E:\Others\Directories\plk\coffe.pro::FB_Display (FB-ST)::2]
+[E:\Others\Directories\plk\coffe.pro::Global_Variables::49]
+d1
+##LD :: ##TODO
+##END_IDENTIFIER_ITEM
+
+##IDENTIFIER_ITEM
+[E:\Others\Directories\plk\coffe.pro::FB_Display (FB-ST)::3]
+[E:\Others\Directories\plk\coffe.pro::Global_Variables::50]
+d2
+##LD :: ##TODO
+##END_IDENTIFIER_ITEM
+
+##IDENTIFIER_ITEM
+[E:\Others\Directories\plk\coffe.pro::FB_Heater (FB-ST)::1]
+[E:\Others\Directories\plk\coffe.pro::PLC_PRG (PRG-ST)::10]
+FB_Heater
+##LD :: ##TODO
+##END_IDENTIFIER_ITEM
+
+##IDENTIFIER_ITEM
+[E:\Others\Directories\plk\coffe.pro::FB_Heater (FB-ST)::1]
+[E:\Others\Directories\plk\coffe.pro::FB_HeaterDiag (FB-ST)::5]
+[E:\Others\Directories\plk\coffe.pro::FB_HeaterDiag (FB-ST)::10]
+[E:\Others\Directories\plk\coffe.pro::FB_SimHeater (FB-ST)::2]
+[E:\Others\Directories\plk\coffe.pro::Global_Variables::21]
+actHtr
+##LD :: ##TODO
+##END_IDENTIFIER_ITEM
+
+##IDENTIFIER_ITEM
+[E:\Others\Directories\plk\coffe.pro::FB_Heater (FB-ST)::1]
+[E:\Others\Directories\plk\coffe.pro::FB_RelayTemp (FB-ST)::2]
+[E:\Others\Directories\plk\coffe.pro::FB_SimHeater (FB-ST)::12]
+[E:\Others\Directories\plk\coffe.pro::Global_Variables::12]
+[E:\Others\Directories\plk\coffe.pro::Vis_Dynamic::3]
+sLT
+##LD :: ##TODO
+##END_IDENTIFIER_ITEM
+
+##IDENTIFIER_ITEM
+[E:\Others\Directories\plk\coffe.pro::FB_Heater (FB-ST)::2]
+[E:\Others\Directories\plk\coffe.pro::FB_RelayTemp (FB-ST)::1]
+[E:\Others\Directories\plk\coffe.pro::FB_SimHeater (FB-ST)::13]
+[E:\Others\Directories\plk\coffe.pro::Global_Variables::11]
+[E:\Others\Directories\plk\coffe.pro::Vis_Dynamic::2]
+sUT
+##LD :: ##TODO
+##END_IDENTIFIER_ITEM
+
+##IDENTIFIER_ITEM
+[E:\Others\Directories\plk\coffe.pro::FB_Heater (FB-ST)::2]
+[E:\Others\Directories\plk\coffe.pro::FB_HeaterDiag (FB-ST)::8]
+[E:\Others\Directories\plk\coffe.pro::FB_RunLatch (FB-ST)::9]
+[E:\Others\Directories\plk\coffe.pro::Global_Variables::45]
+errHtr
+##LD :: ##TODO
+##END_IDENTIFIER_ITEM
+
+##IDENTIFIER_ITEM
+[E:\Others\Directories\plk\coffe.pro::FB_Heater (FB-ST)::2]
+[E:\Others\Directories\plk\coffe.pro::FB_Modes (FB-ST)::1]
+[E:\Others\Directories\plk\coffe.pro::FB_Modes (FB-ST)::2]
+[E:\Others\Directories\plk\coffe.pro::FB_Modes (FB-ST)::4]
+[E:\Others\Directories\plk\coffe.pro::FB_Modes (FB-ST)::6]
+[E:\Others\Directories\plk\coffe.pro::FB_RunLatch (FB-ST)::12]
+[E:\Others\Directories\plk\coffe.pro::FB_RunLatch (FB-ST)::13]
+[E:\Others\Directories\plk\coffe.pro::FB_RunLatch (FB-ST)::14]
+[E:\Others\Directories\plk\coffe.pro::Global_Variables::29]
+mSysOn
+##LD :: ##TODO
+##END_IDENTIFIER_ITEM
+
+##IDENTIFIER_ITEM
+[E:\Others\Directories\plk\coffe.pro::FB_HeaterColor (FB-ST)::1]
+[E:\Others\Directories\plk\coffe.pro::PLC_PRG (PRG-ST)::8]
+FB_HeaterColor
+##LD :: ##TODO
+##END_IDENTIFIER_ITEM
+
+##IDENTIFIER_ITEM
+[E:\Others\Directories\plk\coffe.pro::FB_HeaterColor (FB-ST)::3]
+[E:\Others\Directories\plk\coffe.pro::FB_HeaterColor (FB-ST)::2]
+[E:\Others\Directories\plk\coffe.pro::FB_HeaterColor (FB-ST)::4]
+[E:\Others\Directories\plk\coffe.pro::FB_HeaterColor (FB-ST)::6]
+[E:\Others\Directories\plk\coffe.pro::FB_HeaterColor (FB-ST)::8]
+iGB
+##LD :: ##TODO
+##END_IDENTIFIER_ITEM
+
+##IDENTIFIER_ITEM
+[E:\Others\Directories\plk\coffe.pro::FB_HeaterColor (FB-ST)::4]
+[E:\Others\Directories\plk\coffe.pro::FB_HeaterColor (FB-ST)::8]
+[E:\Others\Directories\plk\coffe.pro::FB_HeaterColor (FB-ST)::10]
+iColor
+##LD :: ##TODO
+##END_IDENTIFIER_ITEM
+
+##IDENTIFIER_ITEM
+[E:\Others\Directories\plk\coffe.pro::FB_HeaterColor (FB-ST)::1]
+[E:\Others\Directories\plk\coffe.pro::FB_HeaterColor (FB-ST)::3]
+[E:\Others\Directories\plk\coffe.pro::FB_HeaterColor (FB-ST)::6]
+[E:\Others\Directories\plk\coffe.pro::FB_SimHeater (FB-ST)::3]
+[E:\Others\Directories\plk\coffe.pro::FB_SimHeater (FB-ST)::5]
+[E:\Others\Directories\plk\coffe.pro::FB_SimHeater (FB-ST)::8]
+[E:\Others\Directories\plk\coffe.pro::FB_SimHeater (FB-ST)::9]
+[E:\Others\Directories\plk\coffe.pro::FB_SimHeater (FB-ST)::11]
+[E:\Others\Directories\plk\coffe.pro::FB_SimHeater (FB-ST)::12]
+[E:\Others\Directories\plk\coffe.pro::FB_SimHeater (FB-ST)::13]
+[E:\Others\Directories\plk\coffe.pro::Global_Variables::61]
+rHtrTemp
+##LD :: ##TODO
+##END_IDENTIFIER_ITEM
+
+##IDENTIFIER_ITEM
+[E:\Others\Directories\plk\coffe.pro::FB_HeaterColor (FB-ST)::10]
+[E:\Others\Directories\plk\coffe.pro::Global_Variables::63]
+cHtrColor
+##LD :: ##TODO
+##END_IDENTIFIER_ITEM
+
+##IDENTIFIER_ITEM
+[E:\Others\Directories\plk\coffe.pro::FB_HeaterDiag (FB-ST)::1]
+[E:\Others\Directories\plk\coffe.pro::PLC_PRG (PRG-ST)::6]
+FB_HeaterDiag
+##LD :: ##TODO
+##END_IDENTIFIER_ITEM
+
+##IDENTIFIER_ITEM
+[E:\Others\Directories\plk\coffe.pro::FB_HeaterDiag (FB-ST)::3]
+[E:\Others\Directories\plk\coffe.pro::FB_HeaterDiag (FB-ST)::10]
+[E:\Others\Directories\plk\coffe.pro::FB_HeaterDiag (FB-ST)::14]
+sRTprev
+##LD :: ##TODO
+##END_IDENTIFIER_ITEM
+
+##IDENTIFIER_ITEM
+[E:\Others\Directories\plk\coffe.pro::FB_HeaterDiag (FB-ST)::5]
+[E:\Others\Directories\plk\coffe.pro::FB_HeaterDiag (FB-ST)::9]
+[E:\Others\Directories\plk\coffe.pro::Global_Variables::69]
+tmrHtr
+##LD :: ##TODO
+##END_IDENTIFIER_ITEM
+
+##IDENTIFIER_ITEM
+[E:\Others\Directories\plk\coffe.pro::FB_HeaterDiag (FB-ST)::5]
+[E:\Others\Directories\plk\coffe.pro::FB_Levels (FB-ST)::1]
+[E:\Others\Directories\plk\coffe.pro::FB_Levels (FB-ST)::2]
+[E:\Others\Directories\plk\coffe.pro::FB_Levels (FB-ST)::3]
+IN
+##LD :: ##TODO
+##END_IDENTIFIER_ITEM
+
+##IDENTIFIER_ITEM
+[E:\Others\Directories\plk\coffe.pro::FB_HeaterDiag (FB-ST)::5]
+[E:\Others\Directories\plk\coffe.pro::FB_HeaterDiag (FB-ST)::10]
+[E:\Others\Directories\plk\coffe.pro::FB_HeaterDiag (FB-ST)::14]
+[E:\Others\Directories\plk\coffe.pro::FB_Levels (FB-ST)::2]
+[E:\Others\Directories\plk\coffe.pro::FB_RelayTemp (FB-ST)::3]
+[E:\Others\Directories\plk\coffe.pro::FB_SimHeater (FB-ST)::11]
+[E:\Others\Directories\plk\coffe.pro::Global_Variables::13]
+[E:\Others\Directories\plk\coffe.pro::Vis_Dynamic::4]
+sRT
+##LD :: ##TODO
+##END_IDENTIFIER_ITEM
+
+##IDENTIFIER_ITEM
+[E:\Others\Directories\plk\coffe.pro::FB_HeaterDiag (FB-ST)::9]
+[E:\Others\Directories\plk\coffe.pro::FB_Levels (FB-ST)::6]
+[E:\Others\Directories\plk\coffe.pro::FB_Levels (FB-ST)::8]
+[E:\Others\Directories\plk\coffe.pro::FB_Levels (FB-ST)::10]
+[E:\Others\Directories\plk\coffe.pro::FB_Portion (FB-ST)::7]
+[E:\Others\Directories\plk\coffe.pro::FB_Portion (FB-ST)::9]
+[E:\Others\Directories\plk\coffe.pro::FB_Portion (FB-ST)::11]
+[E:\Others\Directories\plk\coffe.pro::FB_RunLatch (FB-ST)::12]
+[E:\Others\Directories\plk\coffe.pro::FB_StateMachine (FB-ST)::4]
+Q
+##LD :: ##TODO
+##END_IDENTIFIER_ITEM
+
+##IDENTIFIER_ITEM
+[E:\Others\Directories\plk\coffe.pro::FB_HeaterDiag (FB-ST)::11]
+[E:\Others\Directories\plk\coffe.pro::FB_Portion (FB-ST)::5]
+[E:\Others\Directories\plk\coffe.pro::FB_RunLatch (FB-ST)::4]
+[E:\Others\Directories\plk\coffe.pro::FB_RunLatch (FB-ST)::8]
+[E:\Others\Directories\plk\coffe.pro::Global_Variables::5]
+[E:\Others\Directories\plk\coffe.pro::Vis_Cofeewarka::37]
+[E:\Others\Directories\plk\coffe.pro::Vis_Dynamic::8]
+pbAvost
+##LD :: ##TODO
+##END_IDENTIFIER_ITEM
+
+##IDENTIFIER_ITEM
+[E:\Others\Directories\plk\coffe.pro::FB_Levels (FB-ST)::1]
+[E:\Others\Directories\plk\coffe.pro::PLC_PRG (PRG-ST)::5]
+FB_Levels
+##LD :: ##TODO
+##END_IDENTIFIER_ITEM
+
+##IDENTIFIER_ITEM
+[E:\Others\Directories\plk\coffe.pro::FB_Levels (FB-ST)::1]
+[E:\Others\Directories\plk\coffe.pro::FB_Levels (FB-ST)::8]
+[E:\Others\Directories\plk\coffe.pro::Global_Variables::66]
+tmrFeed
+##LD :: ##TODO
+##END_IDENTIFIER_ITEM
+
+##IDENTIFIER_ITEM
+[E:\Others\Directories\plk\coffe.pro::FB_Levels (FB-ST)::1]
+[E:\Others\Directories\plk\coffe.pro::FB_Levels (FB-ST)::6]
+[E:\Others\Directories\plk\coffe.pro::FB_Modes (FB-ST)::8]
+[E:\Others\Directories\plk\coffe.pro::FB_SimWater (FB-ST)::4]
+[E:\Others\Directories\plk\coffe.pro::Global_Variables::17]
+vlv1
+##LD :: ##TODO
+##END_IDENTIFIER_ITEM
+
+##IDENTIFIER_ITEM
+[E:\Others\Directories\plk\coffe.pro::FB_Levels (FB-ST)::1]
+[E:\Others\Directories\plk\coffe.pro::FB_Levels (FB-ST)::6]
+[E:\Others\Directories\plk\coffe.pro::FB_Modes (FB-ST)::1]
+[E:\Others\Directories\plk\coffe.pro::FB_Modes (FB-ST)::2]
+[E:\Others\Directories\plk\coffe.pro::FB_Modes (FB-ST)::8]
+[E:\Others\Directories\plk\coffe.pro::FB_RelayLevel (FB-ST)::1]
+[E:\Others\Directories\plk\coffe.pro::FB_RunLatch (FB-ST)::5]
+[E:\Others\Directories\plk\coffe.pro::FB_RunLatch (FB-ST)::10]
+[E:\Others\Directories\plk\coffe.pro::FB_SimWater (FB-ST)::20]
+[E:\Others\Directories\plk\coffe.pro::Global_Variables::14]
+[E:\Others\Directories\plk\coffe.pro::Vis_Dynamic::5]
+sDU
+##LD :: ##TODO
+##END_IDENTIFIER_ITEM
+
+##IDENTIFIER_ITEM
+[E:\Others\Directories\plk\coffe.pro::FB_Levels (FB-ST)::2]
+[E:\Others\Directories\plk\coffe.pro::FB_Levels (FB-ST)::10]
+[E:\Others\Directories\plk\coffe.pro::Global_Variables::68]
+tmrBoil
+##LD :: ##TODO
+##END_IDENTIFIER_ITEM
+
+##IDENTIFIER_ITEM
+[E:\Others\Directories\plk\coffe.pro::FB_Levels (FB-ST)::2]
+[E:\Others\Directories\plk\coffe.pro::FB_Modes (FB-ST)::4]
+[E:\Others\Directories\plk\coffe.pro::Global_Variables::25]
+mHeat
+##LD :: ##TODO
+##END_IDENTIFIER_ITEM
+
+##IDENTIFIER_ITEM
+[E:\Others\Directories\plk\coffe.pro::FB_Levels (FB-ST)::3]
+[E:\Others\Directories\plk\coffe.pro::FB_Levels (FB-ST)::6]
+[E:\Others\Directories\plk\coffe.pro::FB_StateMachine (FB-ST)::4]
+[E:\Others\Directories\plk\coffe.pro::Global_Variables::67]
+tmrSteam
+##LD :: ##TODO
+##END_IDENTIFIER_ITEM
+
+##IDENTIFIER_ITEM
+[E:\Others\Directories\plk\coffe.pro::FB_Levels (FB-ST)::3]
+[E:\Others\Directories\plk\coffe.pro::FB_Levels (FB-ST)::8]
+[E:\Others\Directories\plk\coffe.pro::FB_Modes (FB-ST)::9]
+[E:\Others\Directories\plk\coffe.pro::FB_SimWater (FB-ST)::9]
+[E:\Others\Directories\plk\coffe.pro::Global_Variables::18]
+vlv2
+##LD :: ##TODO
+##END_IDENTIFIER_ITEM
+
+##IDENTIFIER_ITEM
+[E:\Others\Directories\plk\coffe.pro::FB_Levels (FB-ST)::6]
+[E:\Others\Directories\plk\coffe.pro::FB_Levels (FB-ST)::10]
+[E:\Others\Directories\plk\coffe.pro::FB_Modes (FB-ST)::1]
+[E:\Others\Directories\plk\coffe.pro::FB_RunLatch (FB-ST)::4]
+[E:\Others\Directories\plk\coffe.pro::FB_RunLatch (FB-ST)::5]
+[E:\Others\Directories\plk\coffe.pro::FB_RunLatch (FB-ST)::6]
+[E:\Others\Directories\plk\coffe.pro::FB_RunLatch (FB-ST)::10]
+[E:\Others\Directories\plk\coffe.pro::FB_StateMachine (FB-ST)::2]
+[E:\Others\Directories\plk\coffe.pro::Global_Variables::40]
+lpU0
+##LD :: ##TODO
+##END_IDENTIFIER_ITEM
+
+##IDENTIFIER_ITEM
+[E:\Others\Directories\plk\coffe.pro::FB_Levels (FB-ST)::8]
+[E:\Others\Directories\plk\coffe.pro::FB_Modes (FB-ST)::2]
+[E:\Others\Directories\plk\coffe.pro::FB_Modes (FB-ST)::4]
+[E:\Others\Directories\plk\coffe.pro::FB_RunLatch (FB-ST)::5]
+[E:\Others\Directories\plk\coffe.pro::Global_Variables::41]
+lpU1
+##LD :: ##TODO
+##END_IDENTIFIER_ITEM
+
+##IDENTIFIER_ITEM
+[E:\Others\Directories\plk\coffe.pro::FB_Levels (FB-ST)::10]
+[E:\Others\Directories\plk\coffe.pro::FB_Modes (FB-ST)::4]
+[E:\Others\Directories\plk\coffe.pro::FB_Modes (FB-ST)::6]
+[E:\Others\Directories\plk\coffe.pro::Global_Variables::42]
+lpPar
+##LD :: ##TODO
+##END_IDENTIFIER_ITEM
+
+##IDENTIFIER_ITEM
+[E:\Others\Directories\plk\coffe.pro::FB_Modes (FB-ST)::1]
+[E:\Others\Directories\plk\coffe.pro::PLC_PRG (PRG-ST)::11]
+FB_Modes
+##LD :: ##TODO
+##END_IDENTIFIER_ITEM
+
+##IDENTIFIER_ITEM
+[E:\Others\Directories\plk\coffe.pro::FB_Modes (FB-ST)::1]
+[E:\Others\Directories\plk\coffe.pro::FB_Modes (FB-ST)::8]
+[E:\Others\Directories\plk\coffe.pro::FB_SimWater (FB-ST)::22]
+[E:\Others\Directories\plk\coffe.pro::FB_SimWater (FB-ST)::25]
+[E:\Others\Directories\plk\coffe.pro::FB_StateMachine (FB-ST)::2]
+[E:\Others\Directories\plk\coffe.pro::Global_Variables::24]
+mFeed
+##LD :: ##TODO
+##END_IDENTIFIER_ITEM
+
+##IDENTIFIER_ITEM
+[E:\Others\Directories\plk\coffe.pro::FB_Modes (FB-ST)::1]
+[E:\Others\Directories\plk\coffe.pro::FB_Modes (FB-ST)::4]
+[E:\Others\Directories\plk\coffe.pro::FB_Portion (FB-ST)::11]
+[E:\Others\Directories\plk\coffe.pro::FB_RunLatch (FB-ST)::3]
+[E:\Others\Directories\plk\coffe.pro::FB_RunLatch (FB-ST)::14]
+[E:\Others\Directories\plk\coffe.pro::FB_SimWater (FB-ST)::22]
+[E:\Others\Directories\plk\coffe.pro::Global_Variables::31]
+mAvost
+##LD :: ##TODO
+##END_IDENTIFIER_ITEM
+
+##IDENTIFIER_ITEM
+[E:\Others\Directories\plk\coffe.pro::FB_Modes (FB-ST)::6]
+[E:\Others\Directories\plk\coffe.pro::FB_Modes (FB-ST)::9]
+[E:\Others\Directories\plk\coffe.pro::Global_Variables::26]
+mSteam
+##LD :: ##TODO
+##END_IDENTIFIER_ITEM
+
+##IDENTIFIER_ITEM
+[E:\Others\Directories\plk\coffe.pro::FB_Portion (FB-ST)::1]
+[E:\Others\Directories\plk\coffe.pro::PLC_PRG (PRG-ST)::14]
+FB_Portion
+##LD :: ##TODO
+##END_IDENTIFIER_ITEM
+
+##IDENTIFIER_ITEM
+[E:\Others\Directories\plk\coffe.pro::FB_Portion (FB-ST)::9]
+[E:\Others\Directories\plk\coffe.pro::FB_Portion (FB-ST)::1]
+[E:\Others\Directories\plk\coffe.pro::FB_Portion (FB-ST)::7]
+trigPlus
+##LD :: ##TODO
+##END_IDENTIFIER_ITEM
+
+##IDENTIFIER_ITEM
+[E:\Others\Directories\plk\coffe.pro::FB_Portion (FB-ST)::9]
+[E:\Others\Directories\plk\coffe.pro::FB_Portion (FB-ST)::10]
+[E:\Others\Directories\plk\coffe.pro::FB_Portion (FB-ST)::11]
+[E:\Others\Directories\plk\coffe.pro::FB_RunLatch (FB-ST)::7]
+R_TRIG
+##LD :: ##TODO
+##END_IDENTIFIER_ITEM
+
+##IDENTIFIER_ITEM
+[E:\Others\Directories\plk\coffe.pro::FB_Portion (FB-ST)::10]
+[E:\Others\Directories\plk\coffe.pro::FB_Portion (FB-ST)::2]
+[E:\Others\Directories\plk\coffe.pro::FB_Portion (FB-ST)::9]
+trigMinus
+##LD :: ##TODO
+##END_IDENTIFIER_ITEM
+
+##IDENTIFIER_ITEM
+[E:\Others\Directories\plk\coffe.pro::FB_Portion (FB-ST)::11]
+[E:\Others\Directories\plk\coffe.pro::FB_Portion (FB-ST)::3]
+trigDone
+##LD :: ##TODO
+##END_IDENTIFIER_ITEM
+
+##IDENTIFIER_ITEM
+[E:\Others\Directories\plk\coffe.pro::FB_Portion (FB-ST)::1]
+[E:\Others\Directories\plk\coffe.pro::FB_Portion (FB-ST)::2]
+[E:\Others\Directories\plk\coffe.pro::FB_Portion (FB-ST)::3]
+[E:\Others\Directories\plk\coffe.pro::FB_RunLatch (FB-ST)::1]
+CLK
+##LD :: ##TODO
+##END_IDENTIFIER_ITEM
+
+##IDENTIFIER_ITEM
+[E:\Others\Directories\plk\coffe.pro::FB_Portion (FB-ST)::1]
+[E:\Others\Directories\plk\coffe.pro::Global_Variables::7]
+[E:\Others\Directories\plk\coffe.pro::Vis_Cofeewarka::32]
+[E:\Others\Directories\plk\coffe.pro::Vis_Dynamic::6]
+pbPlus
+##LD :: ##TODO
+##END_IDENTIFIER_ITEM
+
+##IDENTIFIER_ITEM
+[E:\Others\Directories\plk\coffe.pro::FB_Portion (FB-ST)::2]
+[E:\Others\Directories\plk\coffe.pro::Global_Variables::8]
+[E:\Others\Directories\plk\coffe.pro::Vis_Cofeewarka::33]
+[E:\Others\Directories\plk\coffe.pro::Vis_Dynamic::7]
+pbMinus
+##LD :: ##TODO
+##END_IDENTIFIER_ITEM
+
+##IDENTIFIER_ITEM
+[E:\Others\Directories\plk\coffe.pro::FB_Portion (FB-ST)::3]
+[E:\Others\Directories\plk\coffe.pro::FB_StateMachine (FB-ST)::4]
+[E:\Others\Directories\plk\coffe.pro::Global_Variables::58]
+cPortionDone
+##LD :: ##TODO
+##END_IDENTIFIER_ITEM
+
+##IDENTIFIER_ITEM
+[E:\Others\Directories\plk\coffe.pro::FB_Portion (FB-ST)::9]
+[E:\Others\Directories\plk\coffe.pro::FB_StateMachine (FB-ST)::2]
+[E:\Others\Directories\plk\coffe.pro::Global_Variables::55]
+cInWork
+##LD :: ##TODO
+##END_IDENTIFIER_ITEM
+
+##IDENTIFIER_ITEM
+[E:\Others\Directories\plk\coffe.pro::FB_RelayLevel (FB-ST)::1]
+[E:\Others\Directories\plk\coffe.pro::PLC_PRG (PRG-ST)::4]
+FB_RelayLevel
+##LD :: ##TODO
+##END_IDENTIFIER_ITEM
+
+##IDENTIFIER_ITEM
+[E:\Others\Directories\plk\coffe.pro::FB_RelayLevel (FB-ST)::1]
+[E:\Others\Directories\plk\coffe.pro::Global_Variables::37]
+lpDU
+##LD :: ##TODO
+##END_IDENTIFIER_ITEM
+
+##IDENTIFIER_ITEM
+[E:\Others\Directories\plk\coffe.pro::FB_RelayTemp (FB-ST)::1]
+[E:\Others\Directories\plk\coffe.pro::PLC_PRG (PRG-ST)::3]
+FB_RelayTemp
+##LD :: ##TODO
+##END_IDENTIFIER_ITEM
+
+##IDENTIFIER_ITEM
+[E:\Others\Directories\plk\coffe.pro::FB_RelayTemp (FB-ST)::1]
+[E:\Others\Directories\plk\coffe.pro::Global_Variables::34]
+lpVT
+##LD :: ##TODO
+##END_IDENTIFIER_ITEM
+
+##IDENTIFIER_ITEM
+[E:\Others\Directories\plk\coffe.pro::FB_RelayTemp (FB-ST)::2]
+[E:\Others\Directories\plk\coffe.pro::Global_Variables::35]
+lpNT
+##LD :: ##TODO
+##END_IDENTIFIER_ITEM
+
+##IDENTIFIER_ITEM
+[E:\Others\Directories\plk\coffe.pro::FB_RelayTemp (FB-ST)::3]
+[E:\Others\Directories\plk\coffe.pro::Global_Variables::36]
+lpRT
+##LD :: ##TODO
+##END_IDENTIFIER_ITEM
+
+##IDENTIFIER_ITEM
+[E:\Others\Directories\plk\coffe.pro::FB_RunLatch (FB-ST)::1]
+[E:\Others\Directories\plk\coffe.pro::PLC_PRG (PRG-ST)::9]
+FB_RunLatch
+##LD :: ##TODO
+##END_IDENTIFIER_ITEM
+
+##IDENTIFIER_ITEM
+[E:\Others\Directories\plk\coffe.pro::FB_RunLatch (FB-ST)::7]
+[E:\Others\Directories\plk\coffe.pro::FB_RunLatch (FB-ST)::1]
+[E:\Others\Directories\plk\coffe.pro::FB_RunLatch (FB-ST)::12]
+trigStart
+##LD :: ##TODO
+##END_IDENTIFIER_ITEM
+
+##IDENTIFIER_ITEM
+[E:\Others\Directories\plk\coffe.pro::FB_RunLatch (FB-ST)::1]
+[E:\Others\Directories\plk\coffe.pro::Global_Variables::4]
+[E:\Others\Directories\plk\coffe.pro::Vis_Cofeewarka::35]
+[E:\Others\Directories\plk\coffe.pro::Vis_Dynamic::19]
+pbStart
+##LD :: ##TODO
+##END_IDENTIFIER_ITEM
+
+##IDENTIFIER_ITEM
+[E:\Others\Directories\plk\coffe.pro::FB_RunLatch (FB-ST)::8]
+[E:\Others\Directories\plk\coffe.pro::FB_RunLatch (FB-ST)::12]
+[E:\Others\Directories\plk\coffe.pro::Global_Variables::54]
+cFin
+##LD :: ##TODO
+##END_IDENTIFIER_ITEM
+
+##IDENTIFIER_ITEM
+[E:\Others\Directories\plk\coffe.pro::FB_RunLatch (FB-ST)::10]
+[E:\Others\Directories\plk\coffe.pro::FB_RunLatch (FB-ST)::13]
+[E:\Others\Directories\plk\coffe.pro::Global_Variables::30]
+mZaver
+##LD :: ##TODO
+##END_IDENTIFIER_ITEM
+
+##IDENTIFIER_ITEM
+[E:\Others\Directories\plk\coffe.pro::FB_RunLatch (FB-ST)::13]
+[E:\Others\Directories\plk\coffe.pro::Global_Variables::6]
+[E:\Others\Directories\plk\coffe.pro::Vis_Cofeewarka::36]
+[E:\Others\Directories\plk\coffe.pro::Vis_Dynamic::20]
+pbZaver
+##LD :: ##TODO
+##END_IDENTIFIER_ITEM
+
+##IDENTIFIER_ITEM
+[E:\Others\Directories\plk\coffe.pro::FB_RunLatch (FB-ST)::14]
+[E:\Others\Directories\plk\coffe.pro::Global_Variables::56]
+cIdleRun
+##LD :: ##TODO
+##END_IDENTIFIER_ITEM
+
+##IDENTIFIER_ITEM
+[E:\Others\Directories\plk\coffe.pro::FB_SimHeater (FB-ST)::1]
+[E:\Others\Directories\plk\coffe.pro::PLC_PRG (PRG-ST)::7]
+FB_SimHeater
+##LD :: ##TODO
+##END_IDENTIFIER_ITEM
+
+##IDENTIFIER_ITEM
+[E:\Others\Directories\plk\coffe.pro::FB_SimHeater (FB-ST)::1]
+[E:\Others\Directories\plk\coffe.pro::Global_Variables::62]
+[E:\Others\Directories\plk\coffe.pro::Vis_Cofeewarka::84]
+[E:\Others\Directories\plk\coffe.pro::Vis_Dynamic::9]
+simAutoHeater
+##LD :: ##TODO
+##END_IDENTIFIER_ITEM
+
+##IDENTIFIER_ITEM
+[E:\Others\Directories\plk\coffe.pro::FB_SimHeater (FB-ST)::2]
+[E:\Others\Directories\plk\coffe.pro::Global_Variables::57]
+[E:\Others\Directories\plk\coffe.pro::Vis_Cofeewarka::85]
+[E:\Others\Directories\plk\coffe.pro::Vis_Dynamic::10]
+cHtrBroken
+##LD :: ##TODO
+##END_IDENTIFIER_ITEM
+
+##IDENTIFIER_ITEM
+[E:\Others\Directories\plk\coffe.pro::FB_SimWater (FB-ST)::1]
+[E:\Others\Directories\plk\coffe.pro::PLC_PRG (PRG-ST)::12]
+FB_SimWater
+##LD :: ##TODO
+##END_IDENTIFIER_ITEM
+
+##IDENTIFIER_ITEM
+[E:\Others\Directories\plk\coffe.pro::FB_SimWater (FB-ST)::3]
+prevMHeat
+##LD :: ##TODO
+##END_IDENTIFIER_ITEM
+
+##IDENTIFIER_ITEM
+[E:\Others\Directories\plk\coffe.pro::FB_SimWater (FB-ST)::4]
+[E:\Others\Directories\plk\coffe.pro::FB_SimWater (FB-ST)::22]
+[E:\Others\Directories\plk\coffe.pro::FB_SimWater (FB-ST)::25]
+prevMFeed
+##LD :: ##TODO
+##END_IDENTIFIER_ITEM
+
+##IDENTIFIER_ITEM
+[E:\Others\Directories\plk\coffe.pro::FB_SimWater (FB-ST)::1]
+[E:\Others\Directories\plk\coffe.pro::Global_Variables::78]
+[E:\Others\Directories\plk\coffe.pro::Vis_Cofeewarka::82]
+[E:\Others\Directories\plk\coffe.pro::Vis_Dynamic::17]
+simFillRes
+##LD :: ##TODO
+##END_IDENTIFIER_ITEM
+
+##IDENTIFIER_ITEM
+[E:\Others\Directories\plk\coffe.pro::FB_SimWater (FB-ST)::1]
+[E:\Others\Directories\plk\coffe.pro::FB_SimWater (FB-ST)::2]
+[E:\Others\Directories\plk\coffe.pro::FB_SimWater (FB-ST)::4]
+[E:\Others\Directories\plk\coffe.pro::FB_SimWater (FB-ST)::5]
+[E:\Others\Directories\plk\coffe.pro::FB_SimWater (FB-ST)::13]
+[E:\Others\Directories\plk\coffe.pro::FB_SimWater (FB-ST)::14]
+[E:\Others\Directories\plk\coffe.pro::FB_SimWater (FB-ST)::20]
+[E:\Others\Directories\plk\coffe.pro::Global_Variables::74]
+[E:\Others\Directories\plk\coffe.pro::Vis_Cofeewarka::3]
+[E:\Others\Directories\plk\coffe.pro::Vis_Dynamic::12]
+rResLevel
+##LD :: ##TODO
+##END_IDENTIFIER_ITEM
+
+##IDENTIFIER_ITEM
+[E:\Others\Directories\plk\coffe.pro::FB_SimWater (FB-ST)::2]
+[E:\Others\Directories\plk\coffe.pro::Global_Variables::79]
+[E:\Others\Directories\plk\coffe.pro::Vis_Cofeewarka::83]
+[E:\Others\Directories\plk\coffe.pro::Vis_Dynamic::18]
+simDrainRes
+##LD :: ##TODO
+##END_IDENTIFIER_ITEM
+
+##IDENTIFIER_ITEM
+[E:\Others\Directories\plk\coffe.pro::FB_SimWater (FB-ST)::6]
+[E:\Others\Directories\plk\coffe.pro::FB_SimWater (FB-ST)::9]
+[E:\Others\Directories\plk\coffe.pro::FB_SimWater (FB-ST)::10]
+[E:\Others\Directories\plk\coffe.pro::FB_SimWater (FB-ST)::15]
+[E:\Others\Directories\plk\coffe.pro::FB_SimWater (FB-ST)::16]
+[E:\Others\Directories\plk\coffe.pro::Global_Variables::75]
+[E:\Others\Directories\plk\coffe.pro::Vis_Cofeewarka::10]
+[E:\Others\Directories\plk\coffe.pro::Vis_Schema::13]
+rBoilLevel
+##LD :: ##TODO
+##END_IDENTIFIER_ITEM
+
+##IDENTIFIER_ITEM
+[E:\Others\Directories\plk\coffe.pro::FB_SimWater (FB-ST)::11]
+[E:\Others\Directories\plk\coffe.pro::FB_SimWater (FB-ST)::17]
+[E:\Others\Directories\plk\coffe.pro::FB_SimWater (FB-ST)::18]
+[E:\Others\Directories\plk\coffe.pro::FB_SimWater (FB-ST)::23]
+[E:\Others\Directories\plk\coffe.pro::Global_Variables::76]
+[E:\Others\Directories\plk\coffe.pro::Vis_Cofeewarka::21]
+rColaLevel
+##LD :: ##TODO
+##END_IDENTIFIER_ITEM
+
+##IDENTIFIER_ITEM
+[E:\Others\Directories\plk\coffe.pro::FB_StateMachine (FB-ST)::1]
+[E:\Others\Directories\plk\coffe.pro::PLC_PRG (PRG-ST)::13]
+FB_StateMachine
+##LD :: ##TODO
+##END_IDENTIFIER_ITEM
+
+##IDENTIFIER_ITEM
+[E:\Others\Directories\plk\coffe.pro::PLC_PRG (PRG-ST)::1]
+PLC_PRG
+##LD :: ##TODO
+##END_IDENTIFIER_ITEM
+
+##IDENTIFIER_ITEM
+[E:\Others\Directories\plk\coffe.pro::PLC_PRG (PRG-ST)::3]
+[E:\Others\Directories\plk\coffe.pro::PLC_PRG (PRG-ST)::5]
+fbRelayTemp
+##LD :: ##TODO
+##END_IDENTIFIER_ITEM
+
+##IDENTIFIER_ITEM
+[E:\Others\Directories\plk\coffe.pro::PLC_PRG (PRG-ST)::4]
+[E:\Others\Directories\plk\coffe.pro::PLC_PRG (PRG-ST)::6]
+fbRelayLevel
+##LD :: ##TODO
+##END_IDENTIFIER_ITEM
+
+##IDENTIFIER_ITEM
+[E:\Others\Directories\plk\coffe.pro::PLC_PRG (PRG-ST)::5]
+[E:\Others\Directories\plk\coffe.pro::PLC_PRG (PRG-ST)::7]
+fbLevels
+##LD :: ##TODO
+##END_IDENTIFIER_ITEM
+
+##IDENTIFIER_ITEM
+[E:\Others\Directories\plk\coffe.pro::PLC_PRG (PRG-ST)::6]
+[E:\Others\Directories\plk\coffe.pro::PLC_PRG (PRG-ST)::10]
+fbHeaterDiag
+##LD :: ##TODO
+##END_IDENTIFIER_ITEM
+
+##IDENTIFIER_ITEM
+[E:\Others\Directories\plk\coffe.pro::PLC_PRG (PRG-ST)::7]
+[E:\Others\Directories\plk\coffe.pro::PLC_PRG (PRG-ST)::2]
+fbSimHeater
+##LD :: ##TODO
+##END_IDENTIFIER_ITEM
+
+##IDENTIFIER_ITEM
+[E:\Others\Directories\plk\coffe.pro::PLC_PRG (PRG-ST)::8]
+[E:\Others\Directories\plk\coffe.pro::PLC_PRG (PRG-ST)::4]
+fbHeaterColor
+##LD :: ##TODO
+##END_IDENTIFIER_ITEM
+
+##IDENTIFIER_ITEM
+[E:\Others\Directories\plk\coffe.pro::PLC_PRG (PRG-ST)::9]
+[E:\Others\Directories\plk\coffe.pro::PLC_PRG (PRG-ST)::11]
+fbRunLatch
+##LD :: ##TODO
+##END_IDENTIFIER_ITEM
+
+##IDENTIFIER_ITEM
+[E:\Others\Directories\plk\coffe.pro::PLC_PRG (PRG-ST)::10]
+[E:\Others\Directories\plk\coffe.pro::PLC_PRG (PRG-ST)::12]
+fbHeater
+##LD :: ##TODO
+##END_IDENTIFIER_ITEM
+
+##IDENTIFIER_ITEM
+[E:\Others\Directories\plk\coffe.pro::PLC_PRG (PRG-ST)::11]
+[E:\Others\Directories\plk\coffe.pro::PLC_PRG (PRG-ST)::15]
+fbModes
+##LD :: ##TODO
+##END_IDENTIFIER_ITEM
+
+##IDENTIFIER_ITEM
+[E:\Others\Directories\plk\coffe.pro::PLC_PRG (PRG-ST)::12]
+[E:\Others\Directories\plk\coffe.pro::PLC_PRG (PRG-ST)::3]
+fbSimWater
+##LD :: ##TODO
+##END_IDENTIFIER_ITEM
+
+##IDENTIFIER_ITEM
+[E:\Others\Directories\plk\coffe.pro::PLC_PRG (PRG-ST)::13]
+fbStateMachine
+##LD :: ##TODO
+##END_IDENTIFIER_ITEM
+
+##IDENTIFIER_ITEM
+[E:\Others\Directories\plk\coffe.pro::PLC_PRG (PRG-ST)::14]
+fbPortion
+##LD :: ##TODO
+##END_IDENTIFIER_ITEM
+
+##IDENTIFIER_ITEM
+[E:\Others\Directories\plk\coffe.pro::PLC_PRG (PRG-ST)::15]
+[E:\Others\Directories\plk\coffe.pro::PLC_PRG (PRG-ST)::16]
+fbDisplay
+##LD :: ##TODO
+##END_IDENTIFIER_ITEM
+
+##IDENTIFIER_ITEM
+[E:\Others\Directories\plk\coffe.pro::Global_Variables::66]
+[E:\Others\Directories\plk\coffe.pro::Global_Variables::67]
+[E:\Others\Directories\plk\coffe.pro::Global_Variables::68]
+[E:\Others\Directories\plk\coffe.pro::Global_Variables::69]
+TON
+##LD :: ##TODO
+##END_IDENTIFIER_ITEM
+
+##IDENTIFIER_ITEM
+[E:\Others\Directories\plk\coffe.pro::Global_Variables::66]
+[E:\Others\Directories\plk\coffe.pro::Global_Variables::67]
+[E:\Others\Directories\plk\coffe.pro::Global_Variables::68]
+[E:\Others\Directories\plk\coffe.pro::Global_Variables::69]
+PT
+##LD :: ##TODO
+##END_IDENTIFIER_ITEM
+
+##IDENTIFIER_ITEM
+[E:\Others\Directories\plk\coffe.pro::Global_Variables::71]
+iLampColor_Level
+##LD :: ##TODO
+##END_IDENTIFIER_ITEM
+
+##IDENTIFIER_ITEM
+[E:\Others\Directories\plk\coffe.pro::Global_Variables::77]
+[E:\Others\Directories\plk\coffe.pro::Vis_Cofeewarka::81]
+[E:\Others\Directories\plk\coffe.pro::Vis_Dynamic::16]
+simAutoWater
+##LD :: ##TODO
+##END_IDENTIFIER_ITEM
+
